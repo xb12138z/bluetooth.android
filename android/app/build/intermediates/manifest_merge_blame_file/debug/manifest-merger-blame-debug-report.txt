@@ -1,0 +1,82 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.bluetoothtracker"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+8-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="30" />
+9-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml
+10
+11    <uses-permission android:name="android.permission.BLUETOOTH" />
+11-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:4:5-68
+11-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:4:22-65
+12    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+12-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:5:5-74
+12-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:5:22-71
+13    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+13-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:6:5-73
+13-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:6:22-70
+14    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+14-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:7:5-76
+14-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:7:22-73
+15    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+15-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:8:5-79
+15-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:8:22-76
+16    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+16-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:9:5-81
+16-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:9:22-78
+17    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+17-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:10:5-85
+17-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:10:22-82
+18    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+18-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:11:5-77
+18-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:11:22-74
+19    <uses-permission android:name="android.permission.WAKE_LOCK" />
+19-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:12:5-68
+19-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:12:22-65
+20
+21    <application
+21-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:14:5-31:19
+22        android:name="com.example.bluetoothtracker.BluetoothApplication"
+22-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:16:9-73
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.5.0] C:\Users\xiaobai\.gradle\caches\transforms-3\53daaf5979e48eb94da11aabaf6f9b0f\transformed\core-1.5.0\AndroidManifest.xml:24:18-86
+24        android:debuggable="true"
+25        android:label="gift"
+25-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:15:9-29
+26        android:supportsRtl="true"
+26-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:17:9-35
+27        android:theme="@style/Theme.BluetoothTracker" >
+27-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:18:9-54
+28        <activity
+28-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:19:9-27:20
+29            android:name="com.example.bluetoothtracker.MainActivity"
+29-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:20:13-41
+30            android:exported="true"
+30-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:21:13-36
+31            android:theme="@style/Theme.BluetoothTracker" >
+31-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:22:13-58
+32            <intent-filter>
+32-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:23:13-26:29
+33                <action android:name="android.intent.action.MAIN" />
+33-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:24:17-69
+33-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:24:25-66
+34
+35                <category android:name="android.intent.category.LAUNCHER" />
+35-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:25:17-77
+35-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:25:27-74
+36            </intent-filter>
+37        </activity>
+38
+39        <service
+39-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:28:9-30:40
+40            android:name="com.example.bluetoothtracker.BluetoothService"
+40-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:29:13-45
+41            android:exported="false" />
+41-->E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:30:13-37
+42    </application>
+43
+44</manifest>

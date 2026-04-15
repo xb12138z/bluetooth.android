@@ -1,0 +1,19 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color gray
+color light_gray
+color purple_100
+color purple_200
+color purple_500
+color purple_700
+color teal_200
+color teal_700
+color white
+drawable ic_launcher_foreground
+id deviceListView
+id refreshButton
+id statusTextView
+layout activity_main
+layout device_list_item
+style Theme.BluetoothTracker

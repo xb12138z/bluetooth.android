@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.bluetoothtracker.app-merged_res-18:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.bluetoothtracker.app-main-20:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\xiaobai\\.gradle\\daemon\\8.5\\com.example.bluetoothtracker.app-merged_res-18:\\layout_device_list_item.xml.flat",
+        "source": "C:\\Users\\xiaobai\\.gradle\\daemon\\8.5\\com.example.bluetoothtracker.app-main-20:\\layout\\device_list_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\xiaobai\\.gradle\\daemon\\8.5\\com.example.bluetoothtracker.app-merged_res-18:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\xiaobai\\.gradle\\daemon\\8.5\\com.example.bluetoothtracker.app-main-20:\\layout\\activity_main.xml"
+    }
+]

@@ -1,0 +1,24 @@
+name: bluetooth_tracker
+description: A cross-platform app to track Bluetooth devices and their last known locations.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  flutter_blue_plus: ^1.36.1
+  location: ^5.0.3
+  shared_preferences: ^2.2.3
+  background_fetch: ^1.2.0
+  flutter_local_notifications: ^17.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true

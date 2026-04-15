@@ -1,0 +1,222 @@
+-- Merging decision tree log ---
+manifest
+ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:2:1-32:12
+INJECTED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:2:1-32:12
+INJECTED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:2:1-32:12
+INJECTED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:2:1-32:12
+MERGED from [com.google.android.material:material:1.4.0] C:\Users\xiaobai\.gradle\caches\transforms-3\a4ebd5f674dbbc9e1ac582451b98e97c\transformed\material-1.4.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.4] C:\Users\xiaobai\.gradle\caches\transforms-3\e83bdf7ad4cb74ff972906546940c91b\transformed\constraintlayout-2.0.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat:1.3.0] C:\Users\xiaobai\.gradle\caches\transforms-3\310783c2e2c625c6ac8fc501765c3976\transformed\appcompat-1.3.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\d207c866c9210c2f971f661a4885df4b\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.3.4] C:\Users\xiaobai\.gradle\caches\transforms-3\9a8706c5f9164a109e3b591425cdc9c4\transformed\fragment-1.3.4\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.2.3] C:\Users\xiaobai\.gradle\caches\transforms-3\06a399f638758597cd5af56504d3707a\transformed\jetified-activity-1.2.3\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat-resources:1.3.0] C:\Users\xiaobai\.gradle\caches\transforms-3\5999d10be965dbbb3a5d630b853809da\transformed\jetified-appcompat-resources-1.3.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\3226de7bd82656e513750060cad9fc05\transformed\drawerlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\xiaobai\.gradle\caches\transforms-3\55d6cd5b68e1547577902675263dc252\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\469131b00e78ab6e74e4c0295dd81fe6\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\xiaobai\.gradle\caches\transforms-3\eaf396da74d95178fc129327b2559ccb\transformed\transition-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\xiaobai\.gradle\caches\transforms-3\433edb7c0fafe2097b6e9b814f285f44\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\xiaobai\.gradle\caches\transforms-3\bf1ad45dd86f643e547776100667881a\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\eb4f1b35e22d8a33a60975326f58beab\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\dceaaa7366259815d6970c0ae1083a22\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\4c5a244139b39f83b4bdaa2bf2ae0e8e\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\xiaobai\.gradle\caches\transforms-3\5dc02c218388a7dcb87e5c801f3cb28e\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\9228ef13418a267573cbcabd768eebf8\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.5.0] C:\Users\xiaobai\.gradle\caches\transforms-3\53daaf5979e48eb94da11aabaf6f9b0f\transformed\core-1.5.0\AndroidManifest.xml:17:1-26:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\eb9a31d5543a2efaff67743e7dd81a1f\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.3.1] C:\Users\xiaobai\.gradle\caches\transforms-3\1433ce824888ab96469ead636188d6d0\transformed\jetified-lifecycle-viewmodel-savedstate-2.3.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.savedstate:savedstate:1.1.0] C:\Users\xiaobai\.gradle\caches\transforms-3\69633eb16ed3810f1948243c76def73a\transformed\jetified-savedstate-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.3.1] C:\Users\xiaobai\.gradle\caches\transforms-3\38fa33c238170260d37fa5525505cc48\transformed\lifecycle-runtime-2.3.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.3.1] C:\Users\xiaobai\.gradle\caches\transforms-3\4281204c1868e7284bd848cb5eaa81dc\transformed\lifecycle-viewmodel-2.3.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\9bea1c1005848675951aef5ea78d6119\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\xiaobai\.gradle\caches\transforms-3\5d302c2e2ce17839b09a0436f543cf2e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\5f46fce155ceb643b7dab90680d2dfa0\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\3a15da86d4c88f7a385d1d91402f57ec\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.3.1] C:\Users\xiaobai\.gradle\caches\transforms-3\018d4ba534c606761b0f14148b608108\transformed\lifecycle-livedata-core-2.3.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.1.0] C:\Users\xiaobai\.gradle\caches\transforms-3\8c9ab4f3e6cfa2f5406aee3b182d3cb9\transformed\core-runtime-2.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\c4264558fec8f64fc2e23fdb09a43884\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\2e03b174553d3fe499015620afc8145c\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\f21a8cae8128b7d20113d11ee896e494\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\bd9a0333a484e0e890fa2b8f403281e1\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\b5dd5a0deffb5849b41ed536acbf6cc2\transformed\jetified-annotation-experimental-1.0.0\AndroidManifest.xml:17:1-24:12
+INJECTED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:2:1-32:12
+INJECTED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:2:1-32:12
+INJECTED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:2:1-32:12
+	package
+		INJECTED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:2:1-32:12
+		INJECTED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:2:1-32:12
+		INJECTED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:2:1-32:12
+		INJECTED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.BLUETOOTH
+ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:4:5-68
+	android:name
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:4:22-65
+uses-permission#android.permission.BLUETOOTH_ADMIN
+ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:5:5-74
+	android:name
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:5:22-71
+uses-permission#android.permission.BLUETOOTH_SCAN
+ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:6:5-73
+	android:name
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:6:22-70
+uses-permission#android.permission.BLUETOOTH_CONNECT
+ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:7:5-76
+	android:name
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:7:22-73
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:8:5-79
+	android:name
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:8:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:9:5-81
+	android:name
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:9:22-78
+uses-permission#android.permission.ACCESS_BACKGROUND_LOCATION
+ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:10:5-85
+	android:name
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:10:22-82
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:11:5-77
+	android:name
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:11:22-74
+uses-permission#android.permission.WAKE_LOCK
+ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:12:5-68
+	android:name
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:12:22-65
+application
+ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:14:5-31:19
+MERGED from [com.google.android.material:material:1.4.0] C:\Users\xiaobai\.gradle\caches\transforms-3\a4ebd5f674dbbc9e1ac582451b98e97c\transformed\material-1.4.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.4.0] C:\Users\xiaobai\.gradle\caches\transforms-3\a4ebd5f674dbbc9e1ac582451b98e97c\transformed\material-1.4.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.4] C:\Users\xiaobai\.gradle\caches\transforms-3\e83bdf7ad4cb74ff972906546940c91b\transformed\constraintlayout-2.0.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.4] C:\Users\xiaobai\.gradle\caches\transforms-3\e83bdf7ad4cb74ff972906546940c91b\transformed\constraintlayout-2.0.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.core:core:1.5.0] C:\Users\xiaobai\.gradle\caches\transforms-3\53daaf5979e48eb94da11aabaf6f9b0f\transformed\core-1.5.0\AndroidManifest.xml:24:5-89
+MERGED from [androidx.core:core:1.5.0] C:\Users\xiaobai\.gradle\caches\transforms-3\53daaf5979e48eb94da11aabaf6f9b0f\transformed\core-1.5.0\AndroidManifest.xml:24:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\xiaobai\.gradle\caches\transforms-3\5d302c2e2ce17839b09a0436f543cf2e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\xiaobai\.gradle\caches\transforms-3\5d302c2e2ce17839b09a0436f543cf2e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.5.0] C:\Users\xiaobai\.gradle\caches\transforms-3\53daaf5979e48eb94da11aabaf6f9b0f\transformed\core-1.5.0\AndroidManifest.xml:24:18-86
+	android:supportsRtl
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:17:9-35
+	android:label
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:15:9-29
+	android:theme
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:18:9-54
+	android:name
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:16:9-73
+activity#com.example.bluetoothtracker.MainActivity
+ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:19:9-27:20
+	android:exported
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:21:13-36
+	android:theme
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:22:13-58
+	android:name
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:20:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:23:13-26:29
+action#android.intent.action.MAIN
+ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:24:17-69
+	android:name
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:24:25-66
+category#android.intent.category.LAUNCHER
+ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:25:17-77
+	android:name
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:25:27-74
+service#com.example.bluetoothtracker.BluetoothService
+ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:28:9-30:40
+	android:exported
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:30:13-37
+	android:name
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml:29:13-45
+uses-sdk
+INJECTED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml
+INJECTED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.4.0] C:\Users\xiaobai\.gradle\caches\transforms-3\a4ebd5f674dbbc9e1ac582451b98e97c\transformed\material-1.4.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.4.0] C:\Users\xiaobai\.gradle\caches\transforms-3\a4ebd5f674dbbc9e1ac582451b98e97c\transformed\material-1.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.4] C:\Users\xiaobai\.gradle\caches\transforms-3\e83bdf7ad4cb74ff972906546940c91b\transformed\constraintlayout-2.0.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.4] C:\Users\xiaobai\.gradle\caches\transforms-3\e83bdf7ad4cb74ff972906546940c91b\transformed\constraintlayout-2.0.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat:1.3.0] C:\Users\xiaobai\.gradle\caches\transforms-3\310783c2e2c625c6ac8fc501765c3976\transformed\appcompat-1.3.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.3.0] C:\Users\xiaobai\.gradle\caches\transforms-3\310783c2e2c625c6ac8fc501765c3976\transformed\appcompat-1.3.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\d207c866c9210c2f971f661a4885df4b\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\d207c866c9210c2f971f661a4885df4b\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.4] C:\Users\xiaobai\.gradle\caches\transforms-3\9a8706c5f9164a109e3b591425cdc9c4\transformed\fragment-1.3.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.4] C:\Users\xiaobai\.gradle\caches\transforms-3\9a8706c5f9164a109e3b591425cdc9c4\transformed\fragment-1.3.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.2.3] C:\Users\xiaobai\.gradle\caches\transforms-3\06a399f638758597cd5af56504d3707a\transformed\jetified-activity-1.2.3\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.2.3] C:\Users\xiaobai\.gradle\caches\transforms-3\06a399f638758597cd5af56504d3707a\transformed\jetified-activity-1.2.3\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.3.0] C:\Users\xiaobai\.gradle\caches\transforms-3\5999d10be965dbbb3a5d630b853809da\transformed\jetified-appcompat-resources-1.3.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.3.0] C:\Users\xiaobai\.gradle\caches\transforms-3\5999d10be965dbbb3a5d630b853809da\transformed\jetified-appcompat-resources-1.3.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\3226de7bd82656e513750060cad9fc05\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\3226de7bd82656e513750060cad9fc05\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\xiaobai\.gradle\caches\transforms-3\55d6cd5b68e1547577902675263dc252\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\xiaobai\.gradle\caches\transforms-3\55d6cd5b68e1547577902675263dc252\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\469131b00e78ab6e74e4c0295dd81fe6\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\469131b00e78ab6e74e4c0295dd81fe6\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\xiaobai\.gradle\caches\transforms-3\eaf396da74d95178fc129327b2559ccb\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\xiaobai\.gradle\caches\transforms-3\eaf396da74d95178fc129327b2559ccb\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\xiaobai\.gradle\caches\transforms-3\433edb7c0fafe2097b6e9b814f285f44\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\xiaobai\.gradle\caches\transforms-3\433edb7c0fafe2097b6e9b814f285f44\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\xiaobai\.gradle\caches\transforms-3\bf1ad45dd86f643e547776100667881a\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\xiaobai\.gradle\caches\transforms-3\bf1ad45dd86f643e547776100667881a\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\eb4f1b35e22d8a33a60975326f58beab\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\eb4f1b35e22d8a33a60975326f58beab\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\dceaaa7366259815d6970c0ae1083a22\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\dceaaa7366259815d6970c0ae1083a22\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\4c5a244139b39f83b4bdaa2bf2ae0e8e\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\4c5a244139b39f83b4bdaa2bf2ae0e8e\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\xiaobai\.gradle\caches\transforms-3\5dc02c218388a7dcb87e5c801f3cb28e\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\xiaobai\.gradle\caches\transforms-3\5dc02c218388a7dcb87e5c801f3cb28e\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\9228ef13418a267573cbcabd768eebf8\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\9228ef13418a267573cbcabd768eebf8\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.5.0] C:\Users\xiaobai\.gradle\caches\transforms-3\53daaf5979e48eb94da11aabaf6f9b0f\transformed\core-1.5.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.5.0] C:\Users\xiaobai\.gradle\caches\transforms-3\53daaf5979e48eb94da11aabaf6f9b0f\transformed\core-1.5.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\eb9a31d5543a2efaff67743e7dd81a1f\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\eb9a31d5543a2efaff67743e7dd81a1f\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.3.1] C:\Users\xiaobai\.gradle\caches\transforms-3\1433ce824888ab96469ead636188d6d0\transformed\jetified-lifecycle-viewmodel-savedstate-2.3.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.3.1] C:\Users\xiaobai\.gradle\caches\transforms-3\1433ce824888ab96469ead636188d6d0\transformed\jetified-lifecycle-viewmodel-savedstate-2.3.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.1.0] C:\Users\xiaobai\.gradle\caches\transforms-3\69633eb16ed3810f1948243c76def73a\transformed\jetified-savedstate-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.1.0] C:\Users\xiaobai\.gradle\caches\transforms-3\69633eb16ed3810f1948243c76def73a\transformed\jetified-savedstate-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.3.1] C:\Users\xiaobai\.gradle\caches\transforms-3\38fa33c238170260d37fa5525505cc48\transformed\lifecycle-runtime-2.3.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.3.1] C:\Users\xiaobai\.gradle\caches\transforms-3\38fa33c238170260d37fa5525505cc48\transformed\lifecycle-runtime-2.3.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.3.1] C:\Users\xiaobai\.gradle\caches\transforms-3\4281204c1868e7284bd848cb5eaa81dc\transformed\lifecycle-viewmodel-2.3.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.3.1] C:\Users\xiaobai\.gradle\caches\transforms-3\4281204c1868e7284bd848cb5eaa81dc\transformed\lifecycle-viewmodel-2.3.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\9bea1c1005848675951aef5ea78d6119\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\9bea1c1005848675951aef5ea78d6119\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\xiaobai\.gradle\caches\transforms-3\5d302c2e2ce17839b09a0436f543cf2e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\xiaobai\.gradle\caches\transforms-3\5d302c2e2ce17839b09a0436f543cf2e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\5f46fce155ceb643b7dab90680d2dfa0\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\5f46fce155ceb643b7dab90680d2dfa0\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\3a15da86d4c88f7a385d1d91402f57ec\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\3a15da86d4c88f7a385d1d91402f57ec\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.3.1] C:\Users\xiaobai\.gradle\caches\transforms-3\018d4ba534c606761b0f14148b608108\transformed\lifecycle-livedata-core-2.3.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.3.1] C:\Users\xiaobai\.gradle\caches\transforms-3\018d4ba534c606761b0f14148b608108\transformed\lifecycle-livedata-core-2.3.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] C:\Users\xiaobai\.gradle\caches\transforms-3\8c9ab4f3e6cfa2f5406aee3b182d3cb9\transformed\core-runtime-2.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] C:\Users\xiaobai\.gradle\caches\transforms-3\8c9ab4f3e6cfa2f5406aee3b182d3cb9\transformed\core-runtime-2.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\c4264558fec8f64fc2e23fdb09a43884\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\c4264558fec8f64fc2e23fdb09a43884\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\2e03b174553d3fe499015620afc8145c\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\2e03b174553d3fe499015620afc8145c\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\f21a8cae8128b7d20113d11ee896e494\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\f21a8cae8128b7d20113d11ee896e494\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\bd9a0333a484e0e890fa2b8f403281e1\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\bd9a0333a484e0e890fa2b8f403281e1\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\b5dd5a0deffb5849b41ed536acbf6cc2\transformed\jetified-annotation-experimental-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.0.0] C:\Users\xiaobai\.gradle\caches\transforms-3\b5dd5a0deffb5849b41ed536acbf6cc2\transformed\jetified-annotation-experimental-1.0.0\AndroidManifest.xml:20:5-22:41
+INJECTED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml
+INJECTED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml
+		INJECTED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml
+		ADDED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml
+		INJECTED from E:\1project\bluetooth\android\app\src\main\AndroidManifest.xml
